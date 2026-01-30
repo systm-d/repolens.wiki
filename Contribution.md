@@ -1,6 +1,6 @@
 <!-- Auto-generated header - Do not edit manually -->
-![Version](https://img.shields.io/badge/version-nightly-orange)
-![Updated](https://img.shields.io/badge/updated-2026-01-26%2013:59%20UTC-blue)
+![Version](https://img.shields.io/badge/version-stable-green)
+![Updated](https://img.shields.io/badge/updated-2026-01-30%2008:28%20UTC-blue)
 
 ---
 
@@ -125,14 +125,18 @@ cargo clippy -- -D warnings
 
 ### Intermédiaire
 
-- Nouvelles règles d'audit
-- Nouveaux formats de sortie
+- Nouvelles règles d'audit (voir `src/rules/categories/`)
+- Nouveaux formats de sortie (voir `src/cli/output/`)
 - Amélioration de l'UX CLI
+- Extension du système de cache (`src/cache/`)
+- Nouveaux hooks Git (`src/hooks/`)
 
 ### Avancé
 
 - Optimisations de performance
-- Nouveaux providers
+- Nouveaux providers (voir `src/providers/`)
+- Extension du module de comparaison (`src/compare/`)
+- Nouvelles catégories de règles (licenses, dependencies, custom)
 - Refactoring de l'architecture
 
 ## Questions ?

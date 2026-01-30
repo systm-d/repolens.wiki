@@ -1,6 +1,6 @@
 <!-- Auto-generated header - Do not edit manually -->
-![Version](https://img.shields.io/badge/version-nightly-orange)
-![Updated](https://img.shields.io/badge/updated-2026-01-26%2013:59%20UTC-blue)
+![Version](https://img.shields.io/badge/version-stable-green)
+![Updated](https://img.shields.io/badge/updated-2026-01-30%2008:28%20UTC-blue)
 
 ---
 
@@ -139,6 +139,8 @@ repolens init --preset strict
 | CONTRIBUTING | ✅ | ❌ | ✅ |
 | CODE_OF_CONDUCT | ✅ | ❌ | ✅ |
 | SECURITY | ✅ | ✅ | ✅ |
+| Conformité licences | ✅ | ✅ | ✅ |
+| Scan dépendances | ✅ | ✅ | ✅ |
 | Approbations requises | 1 | 2 | 2 |
 | Commits signés | ❌ | ✅ | ✅ |
 | URLs internes | ❌ | ✅ | ❌ |
