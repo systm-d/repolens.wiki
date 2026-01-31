@@ -1,6 +1,6 @@
 <!-- Auto-generated header - Do not edit manually -->
-![Version](https://img.shields.io/badge/version-stable-green)
-![Updated](https://img.shields.io/badge/updated-2026-01-30%2013:22%20UTC-blue)
+![Version](https://img.shields.io/badge/version-nightly-orange)
+![Updated](https://img.shields.io/badge/updated-2026-01-31%2001:08%20UTC-blue)
 
 ---
 
