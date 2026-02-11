@@ -1,6 +1,6 @@
 <!-- Auto-generated header - Do not edit manually -->
 ![Version](https://img.shields.io/badge/version-stable-green)
-![Updated](https://img.shields.io/badge/updated-2026--02--11%2015%3A29%20UTC-blue)
+![Updated](https://img.shields.io/badge/updated-2026--02--11%2016%3A42%20UTC-blue)
 
 ---
 
@@ -145,6 +145,20 @@ repolens init --preset strict
 | Commits signés | ❌ | ✅ | ✅ |
 | URLs internes | ❌ | ✅ | ❌ |
 | Discussions GitHub | ✅ | ❌ | ✅ |
+
+### Règles v1.3.0 par preset
+
+| Règle | opensource | enterprise | strict |
+|-------|------------|------------|--------|
+| SEC011-014 (Security features) | ✅ | ✅ | ✅ |
+| SEC015-017 (Actions permissions) | ✅ | ✅ | ✅ |
+| TEAM001-004 (Collaborators) | Info | Warning | Critical |
+| KEY001-002 (Deploy keys) | Info | Warning | Critical |
+| APP001 (Installed apps) | Info | Warning | Warning |
+| HOOK001-003 (Webhooks) | Info | Warning | Critical |
+| ENV001-003 (Environments) | Info | Warning | Critical |
+| CODE001-003 (CODEOWNERS) | Info | ✅ Requis | ✅ Requis |
+| REL001-003 (Releases) | Info | Warning | Warning |
 
 ## Personnalisation d'un preset
 
