@@ -78,7 +78,25 @@ repolens plan --format markdown
 
 # Format HTML (rapport visuel)
 repolens plan --format html --output report.html
+
+# Format CSV / TSV (export tableur, reporting)
+repolens plan --format csv -o findings.csv
+repolens plan --format tsv -o findings.tsv
+
+# Format NDJSON (un finding par ligne, idéal pour jq, Loki, Splunk)
+repolens plan --format ndjson | jq 'select(.severity == "critical")'
+
+# Format JUnit XML (pour GitLab CI, Jenkins, Bitbucket Pipelines, ...)
+repolens plan --format junit -o repolens-junit.xml
 ```
+
+#### Options CSV/TSV
+
+| Flag | Effet |
+|------|-------|
+| `--csv-delimiter <CHAR>` | Délimiteur de colonne (défaut `,`, alternatives `;`, `\|`, `\t`) |
+| `--csv-bom` | Préfixe les bytes UTF-8 BOM (`EF BB BF`) — utile pour Excel |
+| `--csv-keep-newlines` | Conserve les retours-ligne dans les cellules (quoted RFC 4180) au lieu de les remplacer par des espaces |
 
 ### Niveaux de verbosité
 
@@ -212,7 +230,36 @@ repolens report --format json --schema
 
 # Rapport JSON avec validation contre le schéma
 repolens report --format json --schema --validate
+
+# Rapport CSV / TSV / NDJSON (mêmes flags que `plan`)
+repolens report --format csv -o audit-report.csv
+
+# Rapport JUnit XML
+repolens report --format junit -o audit-junit.xml
+
+# Rapport PDF (pure Rust, brandable)
+repolens report --format pdf -o audit-report.pdf
+repolens report --format pdf -o audit-report.pdf --branding ./branding.toml
+repolens report --format pdf -o audit-report.pdf --detailed
 ```
+
+#### Branding PDF
+
+Le format PDF accepte un fichier TOML décrivant l'image et les couleurs à utiliser :
+
+```toml
+# branding.toml
+logo_path        = "assets/logo.png"
+primary_color    = "#0052CC"
+secondary_color  = "#172B4D"
+text_color       = "#000000"
+font_family      = "Helvetica"   # ou "Times", "Courier"
+header_text      = "Audit confidentiel — Acme Corp"
+footer_text      = "Page %p / %t"
+cover_subtitle   = "Q2 2026"
+```
+
+Validez le PDF généré avec `qpdf --check audit-report.pdf` (exit 0 attendu).
 
 ## JSON Schema
 

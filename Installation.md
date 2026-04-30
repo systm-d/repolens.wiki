@@ -416,6 +416,36 @@ echo $PATH
 export PATH="$PATH:$(pwd)/target/release"
 ```
 
+## Complétions shell
+
+RepoLens fournit une sous-commande `completions` qui imprime un script
+de complétion pour le shell demandé sur la sortie standard. Shells
+supportés : `bash`, `zsh`, `fish`, `powershell`, `elvish`, `nushell`.
+
+```bash
+# Bash (installation système)
+repolens completions bash | sudo tee /etc/bash_completion.d/repolens > /dev/null
+
+# Zsh (déposer dans un répertoire de $fpath)
+repolens completions zsh > "${fpath[1]}/_repolens"
+
+# Fish
+repolens completions fish > ~/.config/fish/completions/repolens.fish
+
+# PowerShell — ajouter à votre profil
+repolens completions powershell >> $PROFILE
+```
+
+Les valeurs des arguments suivants sont auto-complétées :
+
+| Argument | Complète |
+|----------|----------|
+| `--preset` | `opensource`, `enterprise`, `strict` |
+| `--only`, `--skip` | catégories de règles (`secrets`, `files`, `docs`, `security`, ...) |
+| `--format` | dépend de la commande (`plan`/`report`/`compare`) |
+| `-c, --config` | fichiers `.toml` |
+| `-C, --directory` | répertoires |
+
 ## Prochaines étapes
 
 Une fois installé, consultez le [Guide d'utilisation](Guide-d-utilisation) pour commencer à utiliser RepoLens.

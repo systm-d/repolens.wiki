@@ -118,6 +118,7 @@ Pour l'intégration CI/CD, utilisez l'Action GitHub officielle :
 - ✅ **Option -C** : Audit d'un répertoire différent (`repolens -C /path/to/project plan`)
 - ✅ **Mode verbose** : Timing détaillé par catégorie (`-v`, `-vv`, `-vvv`)
 - ✅ **Messages d'erreur améliorés** : Suggestions et contexte pour résoudre les problèmes
+- ✅ **Complétions shell** : `repolens completions <shell>` (bash, zsh, fish, powershell, elvish, nushell)
 
 ### Qualité & Documentation
 - ✅ Vérification des fichiers requis
@@ -128,7 +129,7 @@ Pour l'intégration CI/CD, utilisez l'Action GitHub officielle :
 ### Outils
 - ✅ Génération de plans d'action
 - ✅ Application automatique des correctifs
-- ✅ Formats de sortie multiples (Terminal, JSON, SARIF, Markdown, HTML)
+- ✅ Formats de sortie multiples (Terminal, JSON, SARIF, Markdown, HTML, CSV, TSV, NDJSON, JUnit XML, PDF avec branding)
 - ✅ **Cache d'audit** : Invalidation SHA256 pour des audits plus rapides
 - ✅ **Git hooks** : Pre-commit (secrets) et pre-push (audit complet)
 - ✅ **Comparaison de rapports** : Détection des régressions et améliorations
